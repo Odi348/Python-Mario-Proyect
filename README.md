@@ -1,6 +1,4 @@
 # Python-Mario-Proyect
-# Python Mario Project
-
 Réplica del clásico **Game & Watch: Mario Bros. (1983)** desarrollada en **Python** con la biblioteca **Pyxel**.  
 El proyecto recrea la mecánica original de transporte de paquetes entre cintas, incorporando además distintos niveles de dificultad, sistema de puntuación, gestión de vidas y una arquitectura basada en programación orientada a objetos.
 
